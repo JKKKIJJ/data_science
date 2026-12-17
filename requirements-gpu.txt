@@ -1,0 +1,4 @@
+-r requirements.txt
+# Install the CUDA wheel appropriate for the server before this file.
+# The RTX 3090 experiment used 2.1.2+cu121.
+torch==2.1.2
